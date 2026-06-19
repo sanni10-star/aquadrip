@@ -1,0 +1,706 @@
+[
+  {
+    "id": 95,
+    "name": "Accessoires",
+    "slug": "accessoires",
+    "parent": 94,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Accessoires.webp",
+    "count": 96
+  },
+  {
+    "id": 112,
+    "name": "Accessoires pompes",
+    "slug": "accessoires-pompes",
+    "parent": 111,
+    "image": "",
+    "count": 1
+  },
+  {
+    "id": 88,
+    "name": "Adoucisseurs",
+    "slug": "adoucisseurs",
+    "parent": 86,
+    "image": "",
+    "count": 3
+  },
+  {
+    "id": 116,
+    "name": "Analyse de l’eau",
+    "slug": "analyse-de-leau",
+    "parent": 113,
+    "image": "",
+    "count": 2
+  },
+  {
+    "id": 92,
+    "name": "Anti Tratre",
+    "slug": "anti-tratre",
+    "parent": 86,
+    "image": "",
+    "count": 2
+  },
+  {
+    "id": 248,
+    "name": "Bac à laver",
+    "slug": "bac-a-laver",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Bac-a-laver.webp",
+    "count": 2
+  },
+  {
+    "id": 259,
+    "name": "Baignoire",
+    "slug": "baignoire",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/baignoire.webp",
+    "count": 8
+  },
+  {
+    "id": 283,
+    "name": "Bande poussoir",
+    "slug": "bande-poussoir",
+    "parent": 94,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/bande-poussoir.webp",
+    "count": 1
+  },
+  {
+    "id": 137,
+    "name": "Bidet à poser",
+    "slug": "bidet-a-poser",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Bidet-a-poser.webp",
+    "count": 5
+  },
+  {
+    "id": 140,
+    "name": "Bidet suspendu",
+    "slug": "bidet-suspendu",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Bidet-suspendu.webp",
+    "count": 7
+  },
+  {
+    "id": 136,
+    "name": "Bloc WC à poser",
+    "slug": "bloc-wc-a-poser",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/bloc-wc-a-poser.webp",
+    "count": 20
+  },
+  {
+    "id": 273,
+    "name": "Bonde et siphon",
+    "slug": "bonde-et-siphon",
+    "parent": 136,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/bande-poussoir.webp",
+    "count": 1
+  },
+  {
+    "id": 262,
+    "name": "Cabines de Douche",
+    "slug": "cabines-de-douche",
+    "parent": 94,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/cabines-de-douche.webp",
+    "count": 1
+  },
+  {
+    "id": 90,
+    "name": "Cartouche",
+    "slug": "cartouche",
+    "parent": 86,
+    "image": "",
+    "count": 8
+  },
+  {
+    "id": 72,
+    "name": "Chaudière à gaz",
+    "slug": "chaudiere-a-gaz",
+    "parent": 71,
+    "image": "",
+    "count": 4
+  },
+  {
+    "id": 146,
+    "name": "Chaudière électrique",
+    "slug": "chaudiere-electrique",
+    "parent": 71,
+    "image": "",
+    "count": 1
+  },
+  {
+    "id": 71,
+    "name": "Chauffage",
+    "slug": "chauffage",
+    "parent": 0,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/chauffage.webp",
+    "count": 59
+  },
+  {
+    "id": 73,
+    "name": "Chauffe-eau à gaz",
+    "slug": "chauffe-eau-a-gaz",
+    "parent": 71,
+    "image": "",
+    "count": 4
+  },
+  {
+    "id": 74,
+    "name": "Chauffe-eau électrique",
+    "slug": "chauffe-eau-electrique",
+    "parent": 71,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/chauffage.webp",
+    "count": 34
+  },
+  {
+    "id": 77,
+    "name": "Chauffe-eau instantané",
+    "slug": "chauffe-eau-instantane",
+    "parent": 71,
+    "image": "",
+    "count": 7
+  },
+  {
+    "id": 78,
+    "name": "Chauffe-eau solaire",
+    "slug": "chauffe-eau-solaire",
+    "parent": 71,
+    "image": "",
+    "count": 5
+  },
+  {
+    "id": 79,
+    "name": "Climatisation",
+    "slug": "climatisation",
+    "parent": 0,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/climatiseur.webp",
+    "count": 6
+  },
+  {
+    "id": 80,
+    "name": "Climatiseur split",
+    "slug": "climatiseur-split",
+    "parent": 79,
+    "image": "",
+    "count": 2
+  },
+  {
+    "id": 96,
+    "name": "Coffre-Forts et Boites",
+    "slug": "coffre-forts-et-boites",
+    "parent": 0,
+    "image": "",
+    "count": 4
+  },
+  {
+    "id": 266,
+    "name": "Colonnes de douche",
+    "slug": "colonnes-de-douche",
+    "parent": 100,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Colonnes-de-douche-1.webp",
+    "count": 16
+  },
+  {
+    "id": 118,
+    "name": "Corps Encastrable",
+    "slug": "corps-encastrable",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Corps-Encastrable.webp",
+    "count": 2
+  },
+  {
+    "id": 83,
+    "name": "Cuisine",
+    "slug": "cuisine",
+    "parent": 0,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/cuisine.webp",
+    "count": 69
+  },
+  {
+    "id": 139,
+    "name": "Cuvette suspendue",
+    "slug": "cuvette-suspendue",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Cuvette-suspendue.webp",
+    "count": 12
+  },
+  {
+    "id": 100,
+    "name": "Douches",
+    "slug": "douches",
+    "parent": 94,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/douches.webp",
+    "count": 64
+  },
+  {
+    "id": 85,
+    "name": "Éviers de cuisine",
+    "slug": "eviers-de-cuisine",
+    "parent": 83,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Eviers.webp",
+    "count": 31
+  },
+  {
+    "id": 172,
+    "name": "Filtration",
+    "slug": "filtration",
+    "parent": 113,
+    "image": "",
+    "count": 4
+  },
+  {
+    "id": 244,
+    "name": "Générateur Vapeur",
+    "slug": "generateur-vapeur",
+    "parent": 71,
+    "image": "",
+    "count": 3
+  },
+  {
+    "id": 264,
+    "name": "Jacuzzi",
+    "slug": "jacuzzi",
+    "parent": 0,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/jacuzzi.webp",
+    "count": 2
+  },
+  {
+    "id": 209,
+    "name": "Jardinage",
+    "slug": "jardinage",
+    "parent": 0,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/jardinage.webp",
+    "count": 16
+  },
+  {
+    "id": 145,
+    "name": "Jeu de Montage",
+    "slug": "jeu-de-montage",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/jeu-de-montage.webp",
+    "count": 9
+  },
+  {
+    "id": 98,
+    "name": "Kit WC",
+    "slug": "kit-wc",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Kit-WC.webp",
+    "count": 22
+  },
+  {
+    "id": 99,
+    "name": "Kit WC Apparent",
+    "slug": "kit-wc-apparent",
+    "parent": 98,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Kit-WC-Apparent.png",
+    "count": 7
+  },
+  {
+    "id": 117,
+    "name": "Kit WC Encastre",
+    "slug": "kit-wc-encastre",
+    "parent": 98,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Kit-WC-Apparent.png",
+    "count": 8
+  },
+  {
+    "id": 246,
+    "name": "Lavabo",
+    "slug": "lavabo",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/lavabo.webp",
+    "count": 16
+  },
+  {
+    "id": 190,
+    "name": "Matériel de nettoyage",
+    "slug": "materiel-de-nettoyage",
+    "parent": 113,
+    "image": "",
+    "count": 7
+  },
+  {
+    "id": 114,
+    "name": "Matériel extérieur",
+    "slug": "materiel-exterieur",
+    "parent": 113,
+    "image": "",
+    "count": 13
+  },
+  {
+    "id": 108,
+    "name": "Mélangeur Bidet",
+    "slug": "melangeur-bidet",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Melangeur-Bidet.webp",
+    "count": 3
+  },
+  {
+    "id": 105,
+    "name": "Mélangeur de Baignoire",
+    "slug": "melangeur-de-baignoire",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Melangeur-de-Baignoire.webp",
+    "count": 2
+  },
+  {
+    "id": 104,
+    "name": "Mélangeur de douche",
+    "slug": "melangeur-de-douche",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Melangeur-de-Douche.webp",
+    "count": 1
+  },
+  {
+    "id": 107,
+    "name": "Mélangeur lavabo",
+    "slug": "melangeur-lavabo",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Melangeur-lavabo.webp",
+    "count": 9
+  },
+  {
+    "id": 261,
+    "name": "Meubles",
+    "slug": "meubles",
+    "parent": 94,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/meubles.webp",
+    "count": 19
+  },
+  {
+    "id": 263,
+    "name": "Miroir",
+    "slug": "miroir",
+    "parent": 94,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/miroirs.webp",
+    "count": 5
+  },
+  {
+    "id": 120,
+    "name": "Mitigeur baignoire",
+    "slug": "mitigeur-baignoire",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Mitigeur-baignoire.webp",
+    "count": 14
+  },
+  {
+    "id": 275,
+    "name": "Mitigeur baignoire à poser",
+    "slug": "mitigeur-baignoire-a-poser",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Mitigeur-a-poser-pour-baignoire.webp",
+    "count": 4
+  },
+  {
+    "id": 119,
+    "name": "Mitigeur bidet",
+    "slug": "mitigeur-bidet",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Mitigeur-bidet.webp",
+    "count": 14
+  },
+  {
+    "id": 122,
+    "name": "Mitigeur de baignoire encastrable",
+    "slug": "mitigeur-de-baignoire-encastrable",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Mitigeur-de-baignoire-encastrable.webp",
+    "count": 4
+  },
+  {
+    "id": 106,
+    "name": "Mitigeur de douche",
+    "slug": "mitigeur-de-douche",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Mitigeur-de-douche.webp",
+    "count": 14
+  },
+  {
+    "id": 121,
+    "name": "Mitigeur de douche encastrable",
+    "slug": "mitigeur-de-douche-encastrable",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Mitigeur-de-douche-encastrable.webp",
+    "count": 2
+  },
+  {
+    "id": 110,
+    "name": "Mitigeur Lavabo",
+    "slug": "mitigeur-lavabo",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/mitigeurs-lavabo-.webp",
+    "count": 44
+  },
+  {
+    "id": 260,
+    "name": "Mitigeur lavabo haut",
+    "slug": "mitigeur-lavabo-haut",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Mitigeur-lavabo-haut.webp",
+    "count": 9
+  },
+  {
+    "id": 87,
+    "name": "Osmoseurs",
+    "slug": "osmoseurs",
+    "parent": 86,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Osmoseurs.webp",
+    "count": 7
+  },
+  {
+    "id": 113,
+    "name": "Piscine",
+    "slug": "piscine",
+    "parent": 0,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/piscine.webp",
+    "count": 38
+  },
+  {
+    "id": 404,
+    "name": "Plaque d’action",
+    "slug": "plaque-daction",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Plaque-daction.webp",
+    "count": 1
+  },
+  {
+    "id": 102,
+    "name": "Pommes de Douche, Barre et Flexible",
+    "slug": "pommes-de-douche-barre-et-flexible",
+    "parent": 100,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Pommes-de-douche.webp",
+    "count": 21
+  },
+  {
+    "id": 519,
+    "name": "Pompe a chaleur",
+    "slug": "pompe-a-chaleur",
+    "parent": 71,
+    "image": "",
+    "count": 2
+  },
+  {
+    "id": 123,
+    "name": "Pompe centrifuge",
+    "slug": "pompe-centrifuge",
+    "parent": 111,
+    "image": "",
+    "count": 2
+  },
+  {
+    "id": 125,
+    "name": "Pompe circulateur",
+    "slug": "pompe-circulateur",
+    "parent": 111,
+    "image": "",
+    "count": 2
+  },
+  {
+    "id": 147,
+    "name": "Pompe multicellulaire",
+    "slug": "pompe-multicellulaire",
+    "parent": 111,
+    "image": "",
+    "count": 1
+  },
+  {
+    "id": 398,
+    "name": "Pompe surpresseur",
+    "slug": "pompe-surpresseur",
+    "parent": 111,
+    "image": "",
+    "count": 2
+  },
+  {
+    "id": 126,
+    "name": "Pompe vide cave",
+    "slug": "pompe-vide-cave",
+    "parent": 111,
+    "image": "",
+    "count": 5
+  },
+  {
+    "id": 111,
+    "name": "Pompes",
+    "slug": "pompes",
+    "parent": 0,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/pompes.webp",
+    "count": 12
+  },
+  {
+    "id": 149,
+    "name": "Pompes piscine",
+    "slug": "pompes-piscine",
+    "parent": 113,
+    "image": "",
+    "count": 1
+  },
+  {
+    "id": 89,
+    "name": "Porte filtres",
+    "slug": "porte-filtres",
+    "parent": 86,
+    "image": "",
+    "count": 14
+  },
+  {
+    "id": 258,
+    "name": "Produits d’entretien",
+    "slug": "produits-dentretien",
+    "parent": 0,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Produits-dentretien.webp",
+    "count": 44
+  },
+  {
+    "id": 257,
+    "name": "Produits spécial ‘covid19’",
+    "slug": "produits-special-covid19",
+    "parent": 0,
+    "image": "",
+    "count": 1
+  },
+  {
+    "id": 274,
+    "name": "Projecteurs",
+    "slug": "projecteurs",
+    "parent": 113,
+    "image": "",
+    "count": 2
+  },
+  {
+    "id": 568,
+    "name": "Radiateur",
+    "slug": "radiateur",
+    "parent": 71,
+    "image": "",
+    "count": 1
+  },
+  {
+    "id": 250,
+    "name": "Receveur de douche",
+    "slug": "receveur-de-douche",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Receveur-de-douche.webp",
+    "count": 5
+  },
+  {
+    "id": 230,
+    "name": "Robinet froid",
+    "slug": "robinet-froid",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Robinet-froid.webp",
+    "count": 6
+  },
+  {
+    "id": 109,
+    "name": "Robinet Poussoir",
+    "slug": "robinet-poussoir",
+    "parent": 103,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Robinet-poussoir.webp",
+    "count": 3
+  },
+  {
+    "id": 103,
+    "name": "Robinetterie",
+    "slug": "robinetterie-salle-de-bain",
+    "parent": 94,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Robinetterie-1.webp",
+    "count": 147
+  },
+  {
+    "id": 84,
+    "name": "Robinetterie",
+    "slug": "robinetterie",
+    "parent": 83,
+    "image": "",
+    "count": 36
+  },
+  {
+    "id": 94,
+    "name": "Salle de bain",
+    "slug": "salle-de-bain",
+    "parent": 0,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/salle-de-bain.webp",
+    "count": 455
+  },
+  {
+    "id": 97,
+    "name": "Sanitaire",
+    "slug": "sanitaire",
+    "parent": 94,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/sanitaire.webp",
+    "count": 138
+  },
+  {
+    "id": 276,
+    "name": "sèche main électrique",
+    "slug": "seche-main-electrique",
+    "parent": 71,
+    "image": "",
+    "count": 2
+  },
+  {
+    "id": 212,
+    "name": "Sèche Serviettes",
+    "slug": "seche-serviettes",
+    "parent": 71,
+    "image": "",
+    "count": 2
+  },
+  {
+    "id": 249,
+    "name": "Siège à la Turc",
+    "slug": "siege-a-la-turc",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Sieges-a-la-turque.webp",
+    "count": 1
+  },
+  {
+    "id": 101,
+    "name": "Siphon de Sol",
+    "slug": "siphon-de-sol",
+    "parent": 100,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Siphon-de-sol.webp",
+    "count": 27
+  },
+  {
+    "id": 91,
+    "name": "Testeurs",
+    "slug": "testeurs",
+    "parent": 86,
+    "image": "",
+    "count": 3
+  },
+  {
+    "id": 86,
+    "name": "Traitement des eaux",
+    "slug": "traitement-des-eaux",
+    "parent": 0,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/traitement-des-eaux.webp",
+    "count": 37
+  },
+  {
+    "id": 115,
+    "name": "Traitements chimiques",
+    "slug": "traitements-chimiques",
+    "parent": 113,
+    "image": "",
+    "count": 11
+  },
+  {
+    "id": 247,
+    "name": "Urinoir",
+    "slug": "urinoir",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Urinoir.webp",
+    "count": 1
+  },
+  {
+    "id": 267,
+    "name": "Vasque à poser",
+    "slug": "vasque-a-poser",
+    "parent": 97,
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Vasque-a-poser.webp",
+    "count": 31
+  }
+]

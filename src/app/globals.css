@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+:root {
+  /* Palette Aqua Drip — identité logo */
+  --primary: #1b8fd1;
+  --primary-dark: #0a6399;
+  --primary-light: #5bc0eb;
+  --secondary: #f39200;
+  --secondary-dark: #d87f00;
+  --sun: #fba919;
+  --header-top: #0a6399;
+  --header-main: #1b8fd1;
+  --header-nav: #0a6399;
+  --accent: #f39200;
+  --dark: #14283d;
+  --gray: #64748b;
+  --light: #f0f7fc;
+  --border: #dbeafe;
+  --surface: #ffffff;
+  --surface-muted: #f8fbfe;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: var(--dark);
+  background: var(--surface-muted);
+}
+
+@media (max-width: 767px) {
+  main {
+    padding-bottom: 4.5rem;
+  }
+}
+
+@layer utilities {
+  .container-site {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-title {
+    @apply text-xl font-bold text-[var(--dark)] md:text-2xl;
+  }
+
+  .section-title-footer {
+    @apply mb-4 border-l-4 border-[var(--secondary)] pl-3 text-base font-bold text-white;
+  }
+
+  .section-kicker {
+    @apply text-sm font-bold uppercase tracking-wider text-[var(--secondary)];
+  }
+
+  .footer-link {
+    @apply text-gray-400 transition hover:text-[var(--sun)];
+  }
+
+  .btn-cta {
+    @apply inline-block rounded-full bg-white px-5 py-2.5 text-sm font-bold text-[var(--primary-dark)] shadow-lg transition hover:bg-[var(--secondary)] hover:text-white;
+  }
+
+  .card-brand {
+    @apply overflow-hidden rounded-xl border border-[var(--border)] bg-white shadow-sm transition hover:border-[var(--primary-light)] hover:shadow-md;
+  }
+
+  .category-circle {
+    overflow: hidden;
+    border-radius: 9999px;
+    background: #fff;
+    border: 3px solid var(--sun);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .group:hover .category-circle {
+    border-color: var(--secondary);
+    box-shadow: 0 4px 14px rgba(27, 143, 209, 0.2);
+  }
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.05);
+}
+
+.product-image {
+  transition: transform 0.3s ease;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.prose-product h2 {
+  @apply text-xl font-bold mt-6 mb-3;
+}
+
+.prose-product p {
+  @apply mb-3 text-gray-600 leading-relaxed;
+}
+
+.prose-product ul {
+  @apply list-disc pl-5 mb-3 text-gray-600;
+}

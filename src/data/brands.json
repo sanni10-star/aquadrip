@@ -1,0 +1,442 @@
+[
+  {
+    "id": 565,
+    "name": "Aguamix",
+    "slug": "aguamix",
+    "image": "",
+    "count": 2,
+    "permalink": "https://sani-expert.ma/marque/aguamix/"
+  },
+  {
+    "id": 583,
+    "name": "AL-KO",
+    "slug": "al-ko",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/al-ko/"
+  },
+  {
+    "id": 536,
+    "name": "Aquavit",
+    "slug": "aquavit",
+    "image": "",
+    "count": 3,
+    "permalink": "https://sani-expert.ma/marque/aquavit/"
+  },
+  {
+    "id": 537,
+    "name": "Aquazen",
+    "slug": "aquazen",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/aquazen/"
+  },
+  {
+    "id": 501,
+    "name": "Ariston",
+    "slug": "ariston",
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Ariston-scaled.png",
+    "count": 17,
+    "permalink": "https://sani-expert.ma/marque/ariston/"
+  },
+  {
+    "id": 545,
+    "name": "Armatura",
+    "slug": "armatura",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/armatura/"
+  },
+  {
+    "id": 502,
+    "name": "Astralpool",
+    "slug": "astralpool",
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Astralpool-scaled.jpg",
+    "count": 7,
+    "permalink": "https://sani-expert.ma/marque/astralpool/"
+  },
+  {
+    "id": 512,
+    "name": "Baldini",
+    "slug": "baldini",
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/baldini.png",
+    "count": 26,
+    "permalink": "https://sani-expert.ma/marque/baldini/"
+  },
+  {
+    "id": 667,
+    "name": "Beka",
+    "slug": "beka",
+    "image": "",
+    "count": 2,
+    "permalink": "https://sani-expert.ma/marque/beka/"
+  },
+  {
+    "id": 507,
+    "name": "Bosch",
+    "slug": "bosch",
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Bosch.png",
+    "count": 20,
+    "permalink": "https://sani-expert.ma/marque/bosch/"
+  },
+  {
+    "id": 511,
+    "name": "Chaffoteaux",
+    "slug": "chaffoteaux",
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/chaffoteaux.png",
+    "count": 5,
+    "permalink": "https://sani-expert.ma/marque/chaffoteaux/"
+  },
+  {
+    "id": 561,
+    "name": "Clever",
+    "slug": "clever",
+    "image": "",
+    "count": 3,
+    "permalink": "https://sani-expert.ma/marque/clever/"
+  },
+  {
+    "id": 506,
+    "name": "DAB",
+    "slug": "dab",
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/DAB.png",
+    "count": 27,
+    "permalink": "https://sani-expert.ma/marque/dab/"
+  },
+  {
+    "id": 503,
+    "name": "Duravit",
+    "slug": "duravit",
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Duravit-scaled.png",
+    "count": 13,
+    "permalink": "https://sani-expert.ma/marque/duravit/"
+  },
+  {
+    "id": 541,
+    "name": "ECO",
+    "slug": "eco",
+    "image": "",
+    "count": 3,
+    "permalink": "https://sani-expert.ma/marque/eco/"
+  },
+  {
+    "id": 518,
+    "name": "Faensa",
+    "slug": "faensa",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/faensa/"
+  },
+  {
+    "id": 521,
+    "name": "Fairland",
+    "slug": "fairland",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/fairland/"
+  },
+  {
+    "id": 585,
+    "name": "Ferrari group",
+    "slug": "ferrari-group",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/ferrari-group/"
+  },
+  {
+    "id": 542,
+    "name": "Ferroli",
+    "slug": "ferroli",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/ferroli/"
+  },
+  {
+    "id": 555,
+    "name": "Firmer",
+    "slug": "firmer",
+    "image": "",
+    "count": 3,
+    "permalink": "https://sani-expert.ma/marque/firmer/"
+  },
+  {
+    "id": 552,
+    "name": "Franke",
+    "slug": "franke",
+    "image": "",
+    "count": 10,
+    "permalink": "https://sani-expert.ma/marque/franke/"
+  },
+  {
+    "id": 517,
+    "name": "Garan",
+    "slug": "garan",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/garan/"
+  },
+  {
+    "id": 584,
+    "name": "Gardena",
+    "slug": "gardena",
+    "image": "",
+    "count": 8,
+    "permalink": "https://sani-expert.ma/marque/gardena/"
+  },
+  {
+    "id": 514,
+    "name": "Geberit",
+    "slug": "geberit",
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Geberit-Logo.svg.png",
+    "count": 14,
+    "permalink": "https://sani-expert.ma/marque/geberit/"
+  },
+  {
+    "id": 538,
+    "name": "Gebomed",
+    "slug": "gebomed",
+    "image": "",
+    "count": 2,
+    "permalink": "https://sani-expert.ma/marque/gebomed/"
+  },
+  {
+    "id": 553,
+    "name": "Goslar",
+    "slug": "goslar",
+    "image": "",
+    "count": 4,
+    "permalink": "https://sani-expert.ma/marque/goslar/"
+  },
+  {
+    "id": 505,
+    "name": "Grohe",
+    "slug": "grohe",
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Grohe.png",
+    "count": 29,
+    "permalink": "https://sani-expert.ma/marque/grohe/"
+  },
+  {
+    "id": 571,
+    "name": "GS",
+    "slug": "gs",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/gs/"
+  },
+  {
+    "id": 650,
+    "name": "HADDON ENGLAND",
+    "slug": "haddon-england",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/haddon-england/"
+  },
+  {
+    "id": 508,
+    "name": "Hansgrohe",
+    "slug": "hansgrohe",
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Hansgrohe-scaled.png",
+    "count": 25,
+    "permalink": "https://sani-expert.ma/marque/hansgrohe/"
+  },
+  {
+    "id": 991,
+    "name": "LG",
+    "slug": "lg",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/lg/"
+  },
+  {
+    "id": 564,
+    "name": "Luigi",
+    "slug": "luigi",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/luigi/"
+  },
+  {
+    "id": 570,
+    "name": "MC POLOO",
+    "slug": "mc-poloo",
+    "image": "",
+    "count": 3,
+    "permalink": "https://sani-expert.ma/marque/mc-poloo/"
+  },
+  {
+    "id": 540,
+    "name": "Megalife",
+    "slug": "megalife",
+    "image": "",
+    "count": 3,
+    "permalink": "https://sani-expert.ma/marque/megalife/"
+  },
+  {
+    "id": 554,
+    "name": "Momali",
+    "slug": "momali",
+    "image": "",
+    "count": 2,
+    "permalink": "https://sani-expert.ma/marque/momali/"
+  },
+  {
+    "id": 573,
+    "name": "Orfesa",
+    "slug": "orfesa",
+    "image": "",
+    "count": 3,
+    "permalink": "https://sani-expert.ma/marque/orfesa/"
+  },
+  {
+    "id": 543,
+    "name": "Orona",
+    "slug": "orona",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/orona/"
+  },
+  {
+    "id": 563,
+    "name": "Perla",
+    "slug": "perla",
+    "image": "",
+    "count": 2,
+    "permalink": "https://sani-expert.ma/marque/perla/"
+  },
+  {
+    "id": 510,
+    "name": "Porcher",
+    "slug": "porcher",
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Porcher.png",
+    "count": 13,
+    "permalink": "https://sani-expert.ma/marque/porcher/"
+  },
+  {
+    "id": 419,
+    "name": "Pulsar",
+    "slug": "pulsar",
+    "image": "",
+    "count": 4,
+    "permalink": "https://sani-expert.ma/marque/pulsar/"
+  },
+  {
+    "id": 560,
+    "name": "Ravena",
+    "slug": "ravena",
+    "image": "",
+    "count": 5,
+    "permalink": "https://sani-expert.ma/marque/ravena/"
+  },
+  {
+    "id": 520,
+    "name": "Refcold",
+    "slug": "refcold",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/refcold/"
+  },
+  {
+    "id": 566,
+    "name": "Robimed",
+    "slug": "robimed",
+    "image": "",
+    "count": 7,
+    "permalink": "https://sani-expert.ma/marque/robimed/"
+  },
+  {
+    "id": 516,
+    "name": "Roca",
+    "slug": "roca",
+    "image": "https://sani-expert.ma/wp-content/uploads/2026/01/roca-logo.svg",
+    "count": 3,
+    "permalink": "https://sani-expert.ma/marque/roca/"
+  },
+  {
+    "id": 574,
+    "name": "Rolin",
+    "slug": "rolin",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/rolin/"
+  },
+  {
+    "id": 509,
+    "name": "Rosca",
+    "slug": "rosca",
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Rosca.png",
+    "count": 17,
+    "permalink": "https://sani-expert.ma/marque/rosca/"
+  },
+  {
+    "id": 569,
+    "name": "S4Y",
+    "slug": "s4y",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/s4y/"
+  },
+  {
+    "id": 504,
+    "name": "Sanili",
+    "slug": "sanili",
+    "image": "https://sani-expert.ma/wp-content/uploads/2025/11/Sanili.png",
+    "count": 23,
+    "permalink": "https://sani-expert.ma/marque/sanili/"
+  },
+  {
+    "id": 535,
+    "name": "Sanindusa",
+    "slug": "sanindusa",
+    "image": "",
+    "count": 3,
+    "permalink": "https://sani-expert.ma/marque/sanindusa/"
+  },
+  {
+    "id": 562,
+    "name": "Sanyaccess",
+    "slug": "sanyaccess",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/sanyaccess/"
+  },
+  {
+    "id": 694,
+    "name": "Temex",
+    "slug": "temex",
+    "image": "",
+    "count": 2,
+    "permalink": "https://sani-expert.ma/marque/temex/"
+  },
+  {
+    "id": 544,
+    "name": "Toledo",
+    "slug": "toledo",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/toledo/"
+  },
+  {
+    "id": 683,
+    "name": "Vagris",
+    "slug": "vagris",
+    "image": "",
+    "count": 2,
+    "permalink": "https://sani-expert.ma/marque/vagris/"
+  },
+  {
+    "id": 539,
+    "name": "Wegay",
+    "slug": "wegay",
+    "image": "",
+    "count": 2,
+    "permalink": "https://sani-expert.ma/marque/wegay/"
+  },
+  {
+    "id": 572,
+    "name": "Zenith",
+    "slug": "zenith",
+    "image": "",
+    "count": 1,
+    "permalink": "https://sani-expert.ma/marque/zenith/"
+  }
+]

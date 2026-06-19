@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 72" fill="none" role="img" aria-label="Aqua Drip">
+  <defs>
+    <linearGradient id="icSun" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#FFC94D"/>
+      <stop offset="1" stop-color="#F39200"/>
+    </linearGradient>
+    <linearGradient id="icW1" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0" stop-color="#7ECBF0"/>
+      <stop offset="1" stop-color="#4DB8E8"/>
+    </linearGradient>
+    <linearGradient id="icW2" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0" stop-color="#3AA8DC"/>
+      <stop offset="1" stop-color="#2496CF"/>
+    </linearGradient>
+    <linearGradient id="icW3" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0" stop-color="#1B8FD1"/>
+      <stop offset="1" stop-color="#0A6399"/>
+    </linearGradient>
+  </defs>
+  <circle cx="44" cy="22" r="14" fill="url(#icSun)"/>
+  <path d="M12 32 C22 25 32 25 42 30 C52 35 62 35 74 32 C62 40 52 40 42 35 C32 30 22 30 12 32Z" fill="url(#icW1)"/>
+  <path d="M10 40 C21 33 33 33 44 38 C54 43 64 43 76 40 C64 48 54 48 44 43 C33 38 21 38 10 40Z" fill="url(#icW2)"/>
+  <path d="M14 48 C24 42 35 42 45 46 C54 50 63 50 72 48 C63 55 54 55 45 51 C35 47 24 47 14 48Z" fill="url(#icW3)"/>
+</svg>

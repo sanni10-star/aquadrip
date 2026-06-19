@@ -1,0 +1,8 @@
+# Aqua Drip — règles projet
+
+Ce dossier est le projet **Aqua Drip** uniquement.
+
+- **Ne pas** ouvrir, modifier ou référencer le projet Rizal (`C:\Users\PC\Documents\rizal`).
+- **Ne pas** mélanger les fichiers, configs ou dépendances entre les deux projets.
+- Toutes les modifications vont dans : `C:\Users\PC\Desktop\site web aqua drip`
+- Configuration du site : `src/config/site.ts` (nom, contact, logo)
